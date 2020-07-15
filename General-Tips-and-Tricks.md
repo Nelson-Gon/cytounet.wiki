@@ -16,7 +16,7 @@ This is fairly common and is tied to your machine's computational power. The ide
 
 * Model gives a black prediction
 
-It is likely that model converged too soon and/or you used a very low/high learning rate. Try to change these or train with more data. You can use `load_augmentations` to load process augmented images.  
+It is likely that the model converged too soon and/or you used a very low/high learning rate. Try to change these or train with more data. You can use `load_augmentations` for example to process augmented images and increase your training set.  
 
 
 
