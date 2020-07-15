@@ -1,0 +1,22 @@
+Welcome to `cytounet`'s wiki. First we look at a list of frequently asked questions.
+
+
+* My model is not improving, what should I do?
+
+Try reducing the learning rate. Alternatively, try using a learning rate scheduler or try different combinations of
+different hyper-parameters. This is on the TODO [list](https://github.com/Nelson-Gon/cytounet/issues/11)
+
+* My model has a low loss but does poorly on training data.
+
+Please use `generate_validation_data` and feed the result to `fit_generator`. That way, you can be see how the model does on the training and validation set. Alternatively, try using a different metric. We currently support `dice` and `binary_crossentropy`. You can implement your own and feed it to the metrics argument in `unet`.
+
+* Model cannot train, throws out of resource memory error
+
+This is fairly common and is tied to your machine's computational power. The ideal way would be to have a strong(er) machine. If you're low on resources however, please reduce the `batch_size`, reduce the `input_shape` and/or increase the number of `steps_per_epoch`. This will lead to more training time however. 
+
+* Model gives a black prediction
+
+It is likely that model converged too soon and/or you used a very low/high learning rate. Try to change these or train with more data. You can use `load_augmentations` to load process augmented images.  
+
+
+
