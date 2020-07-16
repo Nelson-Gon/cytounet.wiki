@@ -1,5 +1,8 @@
 Welcome to `cytounet`'s wiki. First we look at a list of frequently asked questions.
 
+* My model trains so slowly, what can I do to get faster training times?
+
+Try reducing the `batch_size`, increasing the number of `steps_per_epoch`, or use a more powerful GPU. You can also try to reduce the `input_size` to the data generators. 
 
 * My model is not improving, what should I do?
 
