@@ -17,7 +17,7 @@ Please use `generate_validation_data` and feed the result to `fit_generator`. Th
 
 This is fairly common and is tied to your machine's computational power. The ideal way would be to have a strong(er) machine. If you're low on resources however, please reduce the `batch_size`, reduce the `input_shape` and/or increase the number of `steps_per_epoch`. This will lead to more training time however. 
 
-If training with augmented data, try using higher `steps_per_epoch` in the `.fit` method.
+If training with augmented data, try using higher `steps_per_epoch` in the `.fit` method. Alternatively, you can set higher `batch_size`s as this reduces the computational load. 
 
 * Model gives a black prediction
 
