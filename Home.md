@@ -4,7 +4,7 @@ Welcome to `cytounet`'s wiki. First we look at a list of frequently asked questi
 
 * Try using a [LRScehduler](https://keras.io/api/callbacks) to "sequentially" decrease the learning rate.
 
-* If using `SGD`, it has been suggested that using a "raw" SGD i.e one without such parameters as decay. You can set `momentum` to None or delete this altogether. At the time of writing, this is not possible without manually editing `cytounet`'s source code. See [this discussion](https://github.com/keras-team/keras/issues/7603)
+* If using `SGD`, it has been suggested that using a "raw" `SGD` i.e. one without such parameters as decay. You can set `momentum` to `None` or delete this altogether. At the time of writing, this is not possible without manually editing `cytounet`'s source code. See [this discussion](https://github.com/keras-team/keras/issues/7603).
 
 **How can I choose an optimal batch_size?**
 
