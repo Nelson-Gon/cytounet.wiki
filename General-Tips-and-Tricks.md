@@ -1,5 +1,17 @@
 Welcome to `cytounet`'s wiki. First we look at a list of frequently asked questions.
 
+**How can I choose an optimal batch_size?**
+
+This will vary depending on your dataset and/or computational resources. For a general overview of the effects of `batch_size`, take a look at this [paper](https://arxiv.org/abs/1711.04623) and this [one](https://www.sciencedirect.com/science/article/pii/S2405959519303455).
+
+In general, it is stated that batch sizes of powers of two perform well for most data sets. 
+
+A simple way to think of this is:
+
+Small batch sizes --> Fast(er) training, faster convergence, greater error in the gradient estimate.
+
+Large batch sizes --> Better estimate, require more computational power and may take more time to converge. 
+
 **Accuracy and Loss are stuck at the same value**
 
 - Try a different optimiser. The default is `SGD` which may not perform well on some datasets. Try using `Adam` and see how that affects your results.
