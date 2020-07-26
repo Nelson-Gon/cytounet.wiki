@@ -2,7 +2,7 @@ Welcome to `cytounet`'s wiki. First we look at a list of frequently asked questi
 
 **How can I choose an optimal batch_size?**
 
-This will vary depending on your dataset and/or computational resources. For a general overview of the effects of `batch_size`, take a look at this [paper](https://arxiv.org/abs/1711.04623) and this [one](https://www.sciencedirect.com/science/article/pii/S2405959519303455).
+This will vary depending on your dataset and/or computational resources. For a general overview of the effects of `batch_size`, take a look at this [paper](https://arxiv.org/abs/1711.04623), [this](https://www.sciencedirect.com/science/article/pii/S2405959519303455) and [this](https://arxiv.org/pdf/1609.04836.pdf).
 
 In general, it is stated that batch sizes of powers of two perform well for most data sets. 
 
