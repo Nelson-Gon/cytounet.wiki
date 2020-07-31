@@ -1,4 +1,13 @@
-Welcome to `cytounet`'s wiki. First we look at a list of frequently asked questions.
+Welcome to `cytounet`'s wiki. 😃
+
+Compiled below is a of frequently asked questions.
+
+**Training with data from load_augmentations leads to the model get stuck after one epoch**
+
+This is related to `keras`' `model.fit` method and the `steps_per_epoch` argument. If you set this in `model.fit`, there may not been enough samples and the method will simply get stuck with no warning. 
+
+What you can do instead is to use the `batch_size` argument and use the appropriate `batch_size` based on you data.
+
 
 **Loss goes up and down**
 
@@ -53,5 +62,7 @@ If training with augmented data, try using higher `steps_per_epoch` in the `.fit
 
 It is likely that the model converged too soon and/or you used a very low/high learning rate. Try to change these or train with more data. You can use `load_augmentations` for example to process augmented images and increase your training set.  
 
+
+Thank you and do let us know if you have further questions. 
 
 
