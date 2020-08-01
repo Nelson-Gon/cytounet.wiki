@@ -2,11 +2,11 @@ Welcome to `cytounet`'s wiki. 😃
 
 Compiled below is a of frequently asked questions.
 
-**Training with data from load_augmentations leads to the model get stuck after one epoch**
+**Training with data from load_augmentations leads to the model getting stuck after one epoch**
 
 This is related to `keras`' `model.fit` method and the `steps_per_epoch` argument. If you set this in `model.fit`, there may not been enough samples and the method will simply get stuck with no warning. 
 
-What you can do instead is to use the `batch_size` argument and use the appropriate `batch_size` based on you data.
+What you can do instead is to use the `batch_size` argument and use an appropriate `batch_size` based on you data.
 
 
 **Loss goes up and down**
