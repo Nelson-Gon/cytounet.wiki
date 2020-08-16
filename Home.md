@@ -1,6 +1,21 @@
 Welcome to `cytounet`'s wiki. 😃
 
-Compiled below is a of frequently asked questions.
+Compiled below is a list of the most frequent questions/problems.
+
+**Model stuck when using predict**
+
+This may depend on your Keras/Tensorflow versions but has in general been fixed. If you meet this issue, please open a new issue.
+
+**Found 0 images when using predict**
+
+Please ensure that your test images are in subfolders. For instance, if you have a folder named `test` with images whose predictions are required, 
+you should structure it as follows: test --> images_to_predict. 
+
+In using `predict`, you should then set the test path as `test` not `test/images_to_predict`. 
+
+**Unknown loss function when using predict**
+
+If you have defined a custom loss function for example `dice_coef`, you need to define a dictionary corresponding to these functions. 
 
 **Training with data from load_augmentations leads to the model getting stuck after one epoch**
 
