@@ -2,6 +2,10 @@ Welcome to `cytounet`'s wiki. 😃
 
 Compiled below is a list of the most frequent questions/problems.
 
+**Size of out_backprop does not match compiled**
+
+Please check that your input size(target_size) is the same as that used during training. It may also arise due to differences in `batch_size`. 
+
 **Model stuck when using predict**
 
 This may depend on your Keras/Tensorflow versions but has in general been fixed. If you meet this issue, please open a new issue.
